@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.pdf
+syllabus_pages/
+.env*
+!.env.example
+
